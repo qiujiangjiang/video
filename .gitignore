@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+logs/
+out/
+dist/
+.env
+*.mp4
+*.srt
+.DS_Store
